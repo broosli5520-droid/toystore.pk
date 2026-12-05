@@ -8,5 +8,6 @@ coverage/
 !.env.example
 /data/
 /uploads/
+/exports/
 !/src/data/
 !/src/data/**

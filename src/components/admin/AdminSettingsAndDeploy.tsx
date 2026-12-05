@@ -259,6 +259,24 @@ export function AdminSettingsAndDeploy({ initialSettings, onReload }: AdminSetti
         </p>
 
         <div className="flex flex-wrap gap-3 pt-2">
+          <a
+            href="/downloads/toystore-pk-project.zip"
+            download="toystore-pk-project.zip"
+            className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-amber-300 text-xs font-semibold inline-flex items-center gap-2"
+          >
+            <Download className="w-4 h-4" />
+            <span>Download Full Project + Functions (.zip)</span>
+          </a>
+
+          <a
+            href="/downloads/toystore-pk-cloudflare-dist.zip"
+            download="toystore-pk-cloudflare-dist.zip"
+            className="px-4 py-2.5 rounded-xl border border-amber-400/60 bg-amber-50 hover:bg-amber-100 text-slate-900 text-xs font-semibold inline-flex items-center gap-2"
+          >
+            <Download className="w-4 h-4" />
+            <span>Download Cloudflare Pages Dist (.zip)</span>
+          </a>
+
           <button
             type="button"
             onClick={handleExport}

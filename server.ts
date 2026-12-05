@@ -665,6 +665,24 @@ app.post('/api/admin/import', requireAdmin, (req, res) => {
   res.json({ ok: true });
 });
 
+app.get('/downloads/toystore-pk-cloudflare-dist.zip', (_req, res) => {
+  const filePath = path.resolve(process.cwd(), 'exports', 'toystore-pk-cloudflare-dist.zip');
+  if (!fs.existsSync(filePath)) {
+    res.status(404).json({ error: 'ZIP archive not generated yet.' });
+    return;
+  }
+  res.download(filePath, 'toystore-pk-cloudflare-dist.zip');
+});
+
+app.get('/downloads/toystore-pk-project.zip', (_req, res) => {
+  const filePath = path.resolve(process.cwd(), 'exports', 'toystore-pk-project.zip');
+  if (!fs.existsSync(filePath)) {
+    res.status(404).json({ error: 'ZIP archive not generated yet.' });
+    return;
+  }
+  res.download(filePath, 'toystore-pk-project.zip');
+});
+
 app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
   const message = err instanceof Error ? err.message : 'Internal server error';
   res.status(400).json({ error: message });
