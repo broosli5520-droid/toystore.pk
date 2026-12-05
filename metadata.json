@@ -1,0 +1,6 @@
+{
+  "name": "toystore.pk",
+  "description": "toystore.pk — Play · Learn · Grow. Liquid Glass online toy store in Pakistan with nationwide Cash on Delivery, WhatsApp ordering, and dynamic admin studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,16 @@
+name = "playcraft-pakistan"
+compatibility_date = "2026-06-01"
+pages_build_output_dir = "dist"
+
+# Bind your Cloudflare D1 database:
+# Run: npx wrangler d1 create playcraft-db
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "playcraft-db"
+# database_id = "YOUR_D1_DATABASE_ID"
+
+# Bind your Cloudflare R2 bucket for unlimited product images:
+# Run: npx wrangler r2 bucket create playcraft-media
+# [[r2_buckets]]
+# binding = "MEDIA_BUCKET"
+# bucket_name = "playcraft-media"
