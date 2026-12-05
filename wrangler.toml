@@ -1,6 +1,10 @@
-name = "playcraft-pakistan"
-compatibility_date = "2026-06-01"
+name = "toystore-pk"
+compatibility_date = "2025-05-01"
 pages_build_output_dir = "dist"
+
+# Cloudflare Pages Functions live in /functions/api/[[route]].ts
+# Note: Do NOT add `main = ...` or `[assets]` here — those are for standalone Workers
+# and conflict with Cloudflare Pages (`npx wrangler pages deploy dist --project-name=toystore-pk`).
 
 # Bind your Cloudflare D1 database:
 # Run: npx wrangler d1 create playcraft-db
@@ -9,7 +13,7 @@ pages_build_output_dir = "dist"
 # database_name = "playcraft-db"
 # database_id = "YOUR_D1_DATABASE_ID"
 
-# Bind your Cloudflare R2 bucket for unlimited product images:
+# Bind your Cloudflare R2 bucket for product images & videos:
 # Run: npx wrangler r2 bucket create playcraft-media
 # [[r2_buckets]]
 # binding = "MEDIA_BUCKET"
